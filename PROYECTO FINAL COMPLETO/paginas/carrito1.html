@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="../estilos/estilocarrito.css" />
+</head>
+<body>
+  <header>
+    <div class="logo-header">
+      <h1>🛒 Tienda Premium</h1>
+    </div>
+  </header>
+
+  <main>
+    
+    <section id="productos">
+  <h2 class="section-title">Nuestros Productos</h2>
+  <div class="productos-grid">
+
+   
+    <div class="producto-card">
+      <img src="../imagenes/imag1.webp" alt="Producto 1">
+      <h3>Bife de chorizo</h3>
+      <p> 1 kg.</p>
+      <span class="precio">Bs105</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+  
+    <div class="producto-card">
+      <img src="../imagenes/imag222.jpg" alt="Producto 2">
+      <h3>Lomo </h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs138</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+    
+    <div class="producto-card">
+      <img src="../imagenes/imag3.png" alt="Producto 3">
+      <h3>Asado de tira</h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs70</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+   
+    <div class="producto-card">
+      <img src="../imagenes/imag4.webp" alt="Producto 4">
+      <h3>Entraña</h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs97 </span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+   
+    <div class="producto-card">
+      <img src="../imagenes/imag5.png" alt="Producto 5">
+      <h3>Picaña</h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs140</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+  
+    <div class="producto-card">
+      <img src="../imagenes/imag6.webp" alt="Producto 6">
+      <h3>Ojo de bife</h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs100</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+  
+    <div class="producto-card">
+      <img src="../imagenes/imag7.png" alt="Producto 7">
+      <h3>Cuadril</h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs85</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+  
+    <div class="producto-card">
+      <img src="../imagenes/imag8.png" alt="Producto 8">
+      <h3>Molleja</h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs92</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+
+   
+    <div class="producto-card">
+      <img src="../imagenes/imag99.jpeg" alt="Producto 9">
+      <h3>Carne Molida</h3>
+      <p>1 kg.</p>
+      <span class="precio">Bs63</span>
+      <input type="number" min="1" value="1" class="cantidad">
+      <button class="agregar">Agregar al carrito</button>
+    </div>
+  </div>
+</section>
+
+
+ 
+    <section id="carrito">
+      <h2 class="section-title">Tu Carrito</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+            <th>Subtotal</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody id="carrito-body"></tbody>
+      </table>
+      <h3 id="total">Total: Bs0</h3>
+    </section>
+
+ 
+    <section id="formulario">
+      <h2 class="section-title">Datos del Cliente</h2>
+      <form id="form-compra">
+        <label>Nombre completo:</label>
+        <input type="text" id="nombre" required>
+
+        <label>Carnet o NIT:</label>
+        <input type="text" id="carnet" required>
+
+        <label>Dirección:</label>
+        <input type="text" id="direccion" placeholder="Escribe tu dirección" required>
+        
+      
+        <div id="mapa">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387190.2799073829!2d-74.25986768755678!3d40.697670063366954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5f2f6a7ab%3A0x5b8b1b1c8edb9cb!2sNew%20York!5e0!3m2!1ses!2sbo!4v1698778412345!5m2!1ses!2sbo"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+
+        <label>Teléfono:</label>
+        <input type="tel" id="telefono" required>
+
+        <h3>Método de Pago</h3>
+        <select id="metodo-pago" required>
+          <option value="">Seleccione una opción</option>
+          <option value="efectivo">Efectivo</option>
+          <option value="qr">Pago con QR</option>
+          <option value="tarjeta">Tarjeta de Crédito/Débito</option>
+        </select>
+
+       
+        <div id="opciones-pago"></div>
+
+        <button type="submit" class="btn-main">Confirmar Compra</button>
+      </form>
+
+      <div id="mensaje-final" class="mensaje-exito" style="display: none;"></div>
+    </section>
+  </main>
+
+
+  <script src="../javascripts/javacarrit.js"></script>
+</body>
+</html>

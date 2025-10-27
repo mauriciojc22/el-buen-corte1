@@ -1,0 +1,344 @@
+/* ================================
+   ESTILOS GENERALES
+================================ */
+:root {
+  --color-fondo: #0d0d0d;
+  --color-secundario: #1b1b1b;
+  --color-dorado: #d4af37;
+  --color-texto: #f5f5f5;
+  --color-acento: #b71c1c;
+  --fuente-titulo: 'Playfair Display', serif;
+  --fuente-texto: 'Montserrat', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fuente-texto);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+/* ================================
+   HEADER
+================================ */
+header {
+  background: linear-gradient(to right, var(--color-fondo), var(--color-secundario));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+  border-bottom: 2px solid var(--color-dorado);
+  flex-wrap: wrap;
+}
+
+.logo-header h1 {
+  font-family: var(--fuente-titulo);
+  color: var(--color-dorado);
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.nav-header {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.nav-header a {
+  text-decoration: none;
+  color: var(--color-texto);
+  font-weight: 500;
+  transition: 0.3s;
+  position: relative;
+}
+
+.nav-header a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background-color: var(--color-dorado);
+  transition: width 0.3s ease;
+}
+
+.nav-header a:hover::after {
+  width: 100%;
+}
+
+/* ================================
+   SECCIÓN HERO
+================================ */
+#hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 60px;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: radial-gradient(circle at center, #1a1a1a 0%, #0d0d0d 100%);
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-left h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.8rem;
+  color: var(--color-dorado);
+  margin-bottom: 10px;
+}
+
+.hero-left p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.btn-main {
+  display: inline-block;
+  padding: 12px 28px;
+  color: var(--color-fondo);
+  background: var(--color-dorado);
+  font-weight: 600;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-main:hover {
+  background: #f0da82;
+}
+
+.hero-carousel {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+}
+
+.slide {
+  display: none;
+  position: relative;
+}
+
+.slide.active {
+  display: block;
+  animation: fadeSlide 1s ease-in-out;
+}
+
+.slide img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+.caption {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  background: rgba(0,0,0,0.6);
+  padding: 10px;
+  text-align: center;
+  font-weight: 500;
+  color: var(--color-dorado);
+  font-size: 1rem;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: scale(1.03); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ================================
+   PRODUCTOS DESTACADOS
+================================ */
+#productos {
+  padding: 70px 40px;
+  text-align: center;
+  background-color: var(--color-secundario);
+}
+
+.section-title {
+  font-family: var(--fuente-titulo);
+  font-size: 2.3rem;
+  color: var(--color-dorado);
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 10px auto 0;
+  background: var(--color-dorado);
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.producto-card {
+  background: #141414;
+  border: 1px solid #333;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-dorado);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+}
+
+.producto-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.producto-card h3 {
+  color: var(--color-dorado);
+  margin: 15px 0 5px;
+  font-size: 1.3rem;
+}
+
+.producto-card p {
+  color: #bbb;
+  font-size: 0.95rem;
+}
+
+.precio {
+  display: block;
+  color: #fff;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.producto-card button {
+  background: transparent;
+  border: 1px solid var(--color-dorado);
+  color: var(--color-dorado);
+  padding: 8px 18px;
+  border-radius: 30px;
+  margin: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.producto-card button:hover {
+  background: var(--color-dorado);
+  color: var(--color-fondo);
+}
+
+/* ================================
+   SOBRE NOSOTROS
+================================ */
+#sobre-nosotros {
+  padding: 80px 30px;
+  text-align: center;
+  background-color: var(--color-fondo);
+}
+
+#sobre-nosotros p {
+  max-width: 750px;
+  margin: 0 auto;
+  color: #ccc;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+/* ================================
+   CONTACTO
+================================ */
+#contacto {
+  background-color: var(--color-secundario);
+  padding: 70px 30px;
+  text-align: center;
+}
+
+#contacto p {
+  font-size: 1.1rem;
+  color: #ddd;
+  margin: 6px 0;
+}
+
+/* ================================
+   FOOTER
+================================ */
+footer {
+  background-color: #000;
+  text-align: center;
+  color: #999;
+  padding: 20px 10px;
+  border-top: 2px solid var(--color-dorado);
+}
+
+footer .redes a {
+  color: var(--color-dorado);
+  margin: 0 6px;
+  text-decoration: none;
+}
+
+footer .redes a:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 900px) {
+  header {
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+  }
+
+  #hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  .hero-carousel {
+    margin-top: 20px;
+    max-width: 50%;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo-header h1 {
+    font-size: 2.3rem;
+  }
+
+  .hero-left h2 {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  footer {
+    font-size: 0.9rem;
+  }
+}

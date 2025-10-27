@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carnicería El Buen Corte</title>
+  <link rel="stylesheet" href="../estilos/estiloprincipal.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    #lang-selector {
+      position: absolute;
+      top: 15px;
+      right: 20px;
+      padding: 5px;
+      border-radius: 5px;
+      border: 1px solid #999;
+    }
+
+    #contacto a {
+      display: block;
+      margin: 5px 0;
+      text-decoration: none;
+      color: #b22222;
+      font-weight: bold;
+    }
+
+    #contacto a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo-header">
+    <h1 id="titulo">El Buen Corte</h1> 
+  </div>
+  <select id="lang-selector">
+    <option value="es">Español</option>
+    <option value="en">English</option>
+  </select>
+  <nav class="nav-header">
+    <a id="nav-cortes" href="catalogo.html">Ver Cortes</a>
+    <a id="nav-carrito" href="carrito1.html">Carrito</a>
+    <a id="nav-contacto" href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <h2 id="hero-titulo">Carne Fresca y de Primera</h2>
+    <p id="hero-texto">Directo a tu mesa en casa</p>
+    <a href="../paginas/catalogo.html" id="hero-boton" class="btn-main">Ver Cortes</a>
+  </div>
+  <div class="hero-carousel">
+    <div class="slide active">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_kV_YBlMuL4xUlYV97iskN-r64ccmREL-NtwUv3nb7toAnI3R84InXJ0VZnnD_own1DM&usqp=CAU" alt="Descuento">
+      <div class="caption" id="cap1">¡10% de Descuento en Cortes Seleccionados!</div>
+    </div>
+    <div class="slide">
+      <img src="https://carnesleomedellin.co/cdn/shop/files/combocompletocarnesleo.jpg?v=1695086010" alt="Combo">
+      <div class="caption" id="cap2">Combo Familiar Especial</div>
+    </div>
+    <div class="slide">
+      <img src="https://www.saborusa.com/wp-content/uploads/2021/02/cortes-de-res.webp" alt="Oferta">
+      <div class="caption" id="cap3">2kg de carne + 0.5kg de chorizos</div>
+    </div>
+  </div>
+</section>
+
+<section id="productos">
+  <h2 class="section-title" id="productos-titulo">Ofertas del Mes</h2>
+  <div class="productos-grid">
+    <div class="producto-card">
+      <img src="../imagenes/imag5.png" alt="picaña">
+      <h3 id="prod1-nombre">Picaña</h3>
+      <p id="prod1-desc">antes 2kg 120bs</p>
+      <span class="precio" id="prod1-precio">ahora 2kg por 90bs/kg</span>
+    </div>
+
+    <div class="producto-card">
+      <img src="../imagenes/imag222.jpg" alt="Combo Parrillero">
+      <h3 id="prod2-nombre">Lomo</h3>
+      <p id="prod2-desc">Antes 4KG 180bs</p>
+      <span class="precio" id="prod2-precio">Ahora 4KG por 110bs</span>
+    </div>
+
+    <div class="producto-card">
+      <img src="../imagenes/imag3.png" alt="Asado de tira">
+      <h3 id="prod3-nombre">Asado de tira</h3>
+      <p id="prod3-desc">Antes el kg a 40bs</p>
+      <span class="precio" id="prod3-precio">Ahora el kg a 25bs/kg</span>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section id="sobre-nosotros">
+  <h2 class="section-title" id="sobre-titulo">Sobre Nosotros</h2>
+  <p id="sobre-texto">En El Buen Corte nos enfocamos en ofrecer carnes de la más alta calidad en Santa Cruz. Seleccionamos cuidadosamente cada corte para garantizar frescura, sabor y confianza.</p>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <h2 class="section-title" id="contacto-titulo">Contacto</h2>
+  <a id="contacto-whatsapp" href="https://wa.me/75696306" target="_blank">📞 WhatsApp</a>
+  <a id="contacto-instagram" href="https://www.instagram.com/" target="_blank">📷 Instagram</a>
+  <a id="contacto-facebook" href="https://www.facebook.com/" target="_blank">📘 Facebook</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p id="footer-texto">&copy; 2025 El Buen Corte. Todos los derechos reservados.</p>
+</footer>
+
+<!-- JS -->
+<script>
+  const texts = {
+    es: {
+      "titulo": "El Buen Corte",
+      "nav-cortes": "Ver Cortes",
+      "nav-productos": "Productos",
+      "nav-carrito": "Carrito",
+      "nav-contacto": "Contacto",
+      "hero-titulo": "Carne Fresca y de Primera",
+      "hero-texto": "Directo a tu mesa en casa",
+      "hero-boton": "Ver Productos",
+      "cap1": "¡10% de Descuento en Cortes Seleccionados!",
+      "cap2": "Combo Familiar Especial",
+      "cap3": "2kg de carne + 0.5kg de chorizos",
+      "productos-titulo": "Ofertas del Mes",
+      "prod1-nombre": "Picaña",
+      "prod1-desc": "antes 2kg 1120bs",
+      "prod1-precio": "ahora 2kg por 90bs/kg",
+      "prod2-nombre": "Lomo",
+      "prod2-desc": "Antes 4KG 180bs",
+      "prod2-precio": "Ahora 4KG por 110bs",
+      "prod3-nombre": "Asado de tira",
+      "prod3-desc": "Antes el kg a 40bs",
+      "prod3-precio": "Ahora el kg a 25bs/kg",
+      "sobre-titulo": "Sobre Nosotros",
+      "sobre-texto": "En El Buen Corte nos enfocamos en ofrecer carnes de la más alta calidad en Santa Cruz. Seleccionamos cuidadosamente cada corte para garantizar frescura, sabor y confianza.",
+      "contacto-titulo": "Contacto",
+      "footer-texto": "© 2025 El Buen Corte. Todos los derechos reservados."
+    },
+    en: {
+      "titulo": "The Good Cut",
+      "nav-cortes": "View Cuts",
+      "nav-productos": "Products",
+      "nav-carrito": "Cart",
+      "nav-contacto": "Contact",
+      "hero-titulo": "Fresh and Premium Meat",
+      "hero-texto": "Delivered straight to your table",
+      "hero-boton": "View Products",
+      "cap1": "10% Off on Selected Cuts!",
+      "cap2": "Special Family Combo",
+      "cap3": "2kg of meat + 0.5kg of sausages",
+      "productos-titulo": "Monthly Offers",
+      "prod1-nombre": "Picanha",
+      "prod1-desc": "Before: 2kg Bs1120",
+      "prod1-precio": "Now 2kg for Bs90/kg",
+      "prod2-nombre": "Tenderloin",
+      "prod2-desc": "Before: 4kg Bs180",
+      "prod2-precio": "Now 4kg for Bs110",
+      "prod3-nombre": "Short Ribs",
+      "prod3-desc": "Before Bs40/kg",
+      "prod3-precio": "Now Bs25/kg",
+      "sobre-titulo": "About Us",
+      "sobre-texto": "At The Good Cut we focus on offering the highest quality meats in Santa Cruz. Each cut is carefully selected to ensure freshness, flavor, and trust.",
+      "contacto-titulo": "Contact",
+      "footer-texto": "© 2025 The Good Cut. All rights reserved."
+    }
+  };
+
+  const selector = document.getElementById("lang-selector");
+  selector.addEventListener("change", (e) => {
+    const lang = e.target.value;
+    for (const id in texts[lang]) {
+      const el = document.getElementById(id);
+      if (el) el.textContent = texts[lang][id];
+    }
+  });
+
+  // Carrusel automático
+  let slides = document.querySelectorAll('.slide');
+  let current = 0;
+  function showSlide(index){
+    slides.forEach((slide,i)=>{
+      slide.classList.remove('active');
+      if(i===index) slide.classList.add('active');
+    });
+  }
+  function nextSlide(){
+    current++;
+    if(current >= slides.length) current = 0;
+    showSlide(current);
+  }
+  setInterval(nextSlide,2000);
+</script>
+
+</body>
+</html>

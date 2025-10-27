@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Cortes de Carne</title>
+  <!-- Enlace al archivo CSS -->
+  <link rel="stylesheet" href="../estilos/styles.css">
+</head>
+<body>
+  <header>
+<div class="volver-container">
+  <a href="../paginas/index.html" class="btn-volver">
+    ← Volver 
+  </a>
+</div>
+    <h1>Catálogo de Cortes de Carne</h1>
+    <p>Conoce nuestros mejores cortes premium</p>
+  </header>
+
+ <section class="catalogo">
+
+    <!-- Corte 1: Bife de Chorizo -->
+    <div class="corte">
+      <img src="../imagenes/imag1.webp" alt="Bife de chorizo">
+      <div class="info">
+        <h2>Bife de Chorizo</h2>
+        <p>Corte jugoso y sabroso, ideal para parrilla. De textura firme y gran sabor.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal1')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal1" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal1')">&times;</span>
+        <h2>Bife de Chorizo</h2>
+        <img src="../imagenes/imag1.webp" alt="Bife de Chorizo" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 300g por persona</p>
+        <p><strong>Cocción ideal:</strong> Parrilla, 5-6 min por lado, término medio</p>
+        <p><strong>Receta sugerida:</strong> Bife de Chorizo con chimichurri</p>
+        <p><strong>Precio:</strong> $18 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 250 kcal por porción, 22g proteína, 18g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 2: Lomo -->
+    <div class="corte">
+      <img src="../imagenes/imag222.jpg" alt="Lomo">
+      <div class="info">
+        <h2>Lomo</h2>
+        <p>Corte magro y tierno, perfecto para preparaciones gourmet o a la plancha.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal2')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal2" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal2')">&times;</span>
+        <h2>Lomo</h2>
+        <img src="../imagenes/imag222.jpg" alt="Lomo" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 250g por persona</p>
+        <p><strong>Cocción ideal:</strong> A la plancha, término medio</p>
+        <p><strong>Receta sugerida:</strong> Lomo al vino tinto con vegetales</p>
+        <p><strong>Precio:</strong> $25 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 200 kcal por porción, 25g proteína, 8g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 3: Asado de Tira -->
+    <div class="corte">
+      <img src="../imagenes/imag3.png" alt="Asado de Tira">
+      <div class="info">
+        <h2>Asado de Tira</h2>
+        <p>Clásico argentino, con hueso y grasa justa para lograr un sabor incomparable.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal3')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal3" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal3')">&times;</span>
+        <h2>Asado de Tira</h2>
+        <img src="../imagenes/imag3.png" alt="Asado de Tira" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 400g por persona</p>
+        <p><strong>Cocción ideal:</strong> Parrilla, fuego medio, 7-8 min por lado</p>
+        <p><strong>Receta sugerida:</strong> Asado de Tira con papas asadas y chimichurri</p>
+        <p><strong>Precio:</strong> $16 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 300 kcal por porción, 20g proteína, 22g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 4: Entraña -->
+    <div class="corte">
+      <img src="../imagenes/imag4.webp" alt="Entraña">
+      <div class="info">
+        <h2>Entraña</h2>
+        <p>Corte con gran sabor, ideal para los amantes de la carne intensa y sabrosa.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal4')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal4" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal4')">&times;</span>
+        <h2>Entraña</h2>
+        <img src="../imagenes/imag4.webp" alt="Entraña" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 250g por persona</p>
+        <p><strong>Cocción ideal:</strong> Parrilla, 4-5 min por lado</p>
+        <p><strong>Receta sugerida:</strong> Entraña con chimichurri y vegetales grillados</p>
+        <p><strong>Precio:</strong> $20 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 280 kcal por porción, 22g proteína, 20g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 5: Picaña -->
+    <div class="corte">
+      <img src="../imagenes/imag5.png" alt="Picaña">
+      <div class="info">
+        <h2>Picaña</h2>
+        <p>Corte brasileño con capa de grasa que realza su sabor y jugosidad al asarse.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal5')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal5" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal5')">&times;</span>
+        <h2>Picaña</h2>
+        <img src="../imagenes/imag5.png" alt="Picaña" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 350g por persona</p>
+        <p><strong>Cocción ideal:</strong> Parrilla, 6-7 min por lado</p>
+        <p><strong>Receta sugerida:</strong> Picaña con salsa de mostaza y papas</p>
+        <p><strong>Precio:</strong> $22 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 290 kcal por porción, 23g proteína, 21g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 6: Ojo de Bife -->
+    <div class="corte">
+      <img src="../imagenes/imag6.webp" alt="Ojo de Bife">
+      <div class="info">
+        <h2>Ojo de Bife</h2>
+        <p>Corte premium con alto contenido de grasa intramuscular, sabor intenso, jugosidad y terneza.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal6')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal6" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal6')">&times;</span>
+        <h2>Ojo de Bife</h2>
+        <img src="../imagenes/imag6.webp" alt="Ojo de Bife" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 300g por persona</p>
+        <p><strong>Cocción ideal:</strong> Parrilla, 5-6 min por lado</p>
+        <p><strong>Receta sugerida:</strong> Ojo de Bife con papas al horno</p>
+        <p><strong>Precio:</strong> $28 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 320 kcal por porción, 24g proteína, 24g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 7: Cuadril -->
+    <div class="corte">
+      <img src="../imagenes/imag7.png" alt="Cuadril">
+      <div class="info">
+        <h2>Cuadril</h2>
+        <p>Corte tierno y sabroso, con el balance justo entre jugosidad y textura.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal7')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal7" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal7')">&times;</span>
+        <h2>Cuadril</h2>
+        <img src="../imagenes/imag7.png" alt="Cuadril" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 300g por persona</p>
+        <p><strong>Cocción ideal:</strong> Parrilla u horno, 6-7 min</p>
+        <p><strong>Receta sugerida:</strong> Cuadril al horno con hierbas</p>
+        <p><strong>Precio:</strong> $17 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 270 kcal por porción, 22g proteína, 18g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 8: Molleja -->
+    <div class="corte">
+      <img src="../imagenes/imag8.png" alt="Molleja">
+      <div class="info">
+        <h2>Molleja</h2>
+        <p>Textura tierna, jugosa y cremosa, muy apreciada en alta cocina.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal8')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal8" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal8')">&times;</span>
+        <h2>Molleja</h2>
+        <img src="../imagenes/imag8.png" alt="Molleja" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 200g por persona</p>
+        <p><strong>Cocción ideal:</strong> Parrilla, 3-4 min por lado</p>
+        <p><strong>Receta sugerida:</strong> Mollejas a la parrilla con limón</p>
+        <p><strong>Precio:</strong> $24 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 220 kcal por porción, 18g proteína, 15g grasa</p>
+      </div>
+    </div>
+
+    <!-- Corte 9: Carne Molida -->
+    <div class="corte">
+      <img src="../imagenes/imag99.jpeg" alt="Carne Molida">
+      <div class="info">
+        <h2>Carne Molida</h2>
+        <p>Textura tierna y jugosa, perfecta para hamburguesas, albóndigas o recetas gourmet.</p>
+        <div class="buttons">
+          <a href="#" class="btn" onclick="abrirModal('modal9')">Ver más</a>
+        </div>
+      </div>
+    </div>
+    <div id="modal9" class="modal">
+      <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('modal9')">&times;</span>
+        <h2>Carne Molida</h2>
+        <img src="../imagenes/imag99.jpeg" alt="Carne Molida" class="modal-img">
+        <div class="estrellas" data-rating="0">
+          <span class="estrella" data-value="1">★</span>
+          <span class="estrella" data-value="2">★</span>
+          <span class="estrella" data-value="3">★</span>
+          <span class="estrella" data-value="4">★</span>
+          <span class="estrella" data-value="5">★</span>
+        </div>
+        <p><strong>Peso recomendado:</strong> 250g por persona</p>
+        <p><strong>Cocción ideal:</strong> Plancha o guisos</p>
+        <p><strong>Receta sugerida:</strong> Hamburguesas caseras con pan brioche</p>
+        <p><strong>Precio:</strong> $12 USD/kg</p>
+        <p><strong>Valor nutricional:</strong> 200 kcal por porción, 20g proteína, 10g grasa</p>
+      </div>
+    </div>
+<div class="corte">
+  <img src="../imagenes/imag10.jfif" alt="Giba">
+  <div class="info">
+    <h2>Giba</h2>
+    <p>Corte proveniente del lomo alto, con una capa de grasa que le aporta sabor y suavidad. Ideal para asar lentamente.</p>
+    <div class="buttons">
+      <a href="#" class="btn" onclick="abrirModal('modal10')">Ver más</a>
+    </div>
+  </div>
+</div>
+
+<div id="modal10" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal('modal10')">&times;</span>
+    <h2>Giba</h2>
+    <img src="../imagenes/imag10.jfif" alt="Giba" class="modal-img">
+    <div class="estrellas" data-rating="0">
+      <span class="estrella" data-value="1">★</span>
+      <span class="estrella" data-value="2">★</span>
+      <span class="estrella" data-value="3">★</span>
+      <span class="estrella" data-value="4">★</span>
+      <span class="estrella" data-value="5">★</span>
+    </div>
+    <p><strong>Peso recomendado:</strong> 350g por persona</p>
+    <p><strong>Cocción ideal:</strong> Parrilla o al horno, fuego medio</p>
+    <p><strong>Receta sugerida:</strong> Giba al horno con especias y papas rústicas</p>
+    <p><strong>Precio:</strong> $19 USD/kg</p>
+    <p><strong>Valor nutricional:</strong> 310 kcal por porción, 23g proteína, 20g grasa</p>
+  </div>
+</div>
+ </section>
+
+  <footer>
+    <p>&copy; 2025 Carnes Premium | Todos los derechos reservados</p>
+  </footer>
+<script src="../javascripts/script.js"></script>
+</body>
+</html>
